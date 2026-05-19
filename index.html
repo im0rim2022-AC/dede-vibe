@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arlloy | Premium Tech-Beauty Ionic Styler</title>
+    <meta name="description" content="팬톤 2024 C와 331 C로 완성된 알로이 프리미엄 3-in-1 이온코어 뷰티 디바이스. 기내 반입 합법 인증 및 혁신적인 스킨케어 테크놀로지를 만나보세요.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">arlloy</a>
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#head-change" class="nav-link">3-in-1 System</a>
+                <a href="#tech-dashboard" class="nav-link">Tech & Spec</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#customizer" class="nav-link">Order</a>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button class="icon-btn" aria-label="Cart" onclick="scrollToCustomizer()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span class="cart-badge">1</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="tag-badge">
+                        <span class="mint-dot"></span>
+                        ION-CORE BEAUTY TECH
+                    </div>
+                    <h1 class="hero-title">The Future of Beauty:<br>3-in-1 Ion-Core</h1>
+                    <p class="hero-description">
+                        팬톤(PANTONE) 2024 C와 331 C 시스템이 엄격히 적용된 프리미엄 테크-뷰티 디바이스.
+                        스마트 이온 도입, 미세 전류 탄력, 마이크로 소닉 클렌징까지 단 하나의 기기로 완벽한 스킨케어 루틴을 설계하세요.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#customizer" class="btn btn-primary">지금 구매하기</a>
+                        <a href="#head-change" class="btn btn-secondary">자세히 보기</a>
+                    </div>
+                    <div class="hero-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-val">3-in-1</span>
+                            <span class="highlight-label">헤드 교체형 시스템</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-val">100%</span>
+                            <span class="highlight-label">기내 반입 가능 인증</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-val">5 Levels</span>
+                            <span class="highlight-label">정밀 이온 감지 제어</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="image-wrapper">
+                        <img src="assets/aethera_device.png" alt="arlloy Device" class="device-image">
+                        <div class="glow-effect"></div>
+                        
+                        <!-- Dynamic Hotspots -->
+                        <div class="hotspot" style="top: 15%; left: 48%;" data-tooltip="3-in-1 헤드 마운트: 전도성 마그네틱 결합 방식">
+                            <span class="hotspot-pulse"></span>
+                        </div>
+                        <div class="hotspot" style="top: 45%; left: 35%;" data-tooltip="스마트 LED 패널: 배터리 상태 및 모드 직관적 표시">
+                            <span class="hotspot-pulse"></span>
+                        </div>
+                        <div class="hotspot" style="top: 65%; left: 52%;" data-tooltip="메탈릭 마그네틱 바디: PANTONE 2024 C 슬레이트 차콜의 고품격 알루미늄 피니시">
+                            <span class="hotspot-pulse"></span>
+                        </div>
+                        <div class="hotspot" style="top: 85%; left: 40%;" data-tooltip="기내 반입 안전 리튬 배터리 내장">
+                            <span class="hotspot-pulse"></span>
+                        </div>
+                    </div>
+                    <div class="tooltip-display" id="hotspot-tooltip">마커를 클릭하여 혁신적인 핵심 기술을 확인해 보세요.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Safety & Certification Banner -->
+        <section class="safety-banner-section">
+            <div class="safety-banner-container">
+                <div class="safety-banner-content">
+                    <span class="banner-badge">TSA FLIGHT SAFETY APPROVED</span>
+                    <h2 class="banner-title">기내 반입 안심 설계 & 3-in-1 특화 테크놀로지</h2>
+                    <p class="banner-desc">
+                        알로이 이온코어는 국제항공운송협회(IATA) 및 TSA 규정(100Wh 미만)을 완벽하게 충족하는 스마트 배터리 보호 안전 칩셋을 탑재하고 있습니다. 
+                        출장과 해외 여행지에서도 규정 위반 걱정 없이 기내에 가볍게 탑승하여 지속적인 스킨케어 리듬을 설계하세요.
+                    </p>
+                    <div class="banner-badges-row">
+                        <div class="badge-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
+                            <span>100% 기내 휴대 반입 허용</span>
+                        </div>
+                        <div class="badge-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2" ry="2"></rect><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                            <span>마그네틱 세이프 락</span>
+                        </div>
+                        <div class="badge-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            <span>KC 안전 인증 마크</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="safety-banner-graphic">
+                    <div class="airplane-track-box">
+                        <div class="pulse-ring"></div>
+                        <svg class="graphic-svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="var(--pantone-mint)" stroke-width="1.2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke-dasharray="3 3"></path>
+                            <path d="M12 22V12"></path>
+                            <path d="M17.8 19.4L12 16.1l-5.8 3.3"></path>
+                            <path d="M19.7 7.3L12 12 4.3 7.3"></path>
+                            <path d="M12 12v5" stroke="var(--pantone-mint)" stroke-width="2"></path>
+                            <circle cx="12" cy="12" r="2" fill="var(--pantone-mint)"></circle>
+                        </svg>
+                        <div class="battery-visual-glow">
+                            <span class="glow-value">8.14 Wh</span>
+                            <span class="glow-status">SECURE CELL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3-in-1 Head Change Tab Section -->
+        <section id="head-change" class="tab-section">
+            <div class="section-header">
+                <span class="sub-title">DYNAMIC INTERACTIVE SYSTEM</span>
+                <h2 class="section-title">3가지 프리미엄 교체형 헤드</h2>
+                <p class="section-desc">용도에 맞춰 간편하게 헤드를 교체하여 스킨케어 효과를 극대화하세요. 활성화 시 Soft Mint Breeze 라인이 표시됩니다.</p>
+            </div>
+            
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="head-ion">
+                        <span class="tab-num">01</span>
+                        <span class="tab-name">이온 리프트 페이셜 헤드</span>
+                    </button>
+                    <button class="tab-btn" data-tab="head-sonic">
+                        <span class="tab-num">02</span>
+                        <span class="tab-name">마이크로 소닉 클렌징 헤드</span>
+                    </button>
+                    <button class="tab-btn" data-tab="head-thermal">
+                        <span class="tab-num">03</span>
+                        <span class="tab-name">써멀 콜라겐 부스트 헤드</span>
+                    </button>
+                </div>
+
+                <div class="tab-content-wrapper">
+                    <!-- Tab Panel 1 -->
+                    <div class="tab-content active" id="head-ion">
+                        <div class="content-text">
+                            <h3>이온 리프트 페이셜 헤드</h3>
+                            <p class="content-desc">갈바닉 이온 미세전류가 에센스의 유효 성분을 진피층 깊숙이 전달하고, 흐트러진 페이스 라인을 매끄럽게 케어합니다.</p>
+                            <ul class="spec-list">
+                                <li><strong>주요 기술:</strong> 갈바닉 이온 도입 & 미세 전류 자극</li>
+                                <li><strong>주요 효과:</strong> 탄력 개선, 에센스 흡수율 400% 증가</li>
+                                <li><strong>권장 사용 주기:</strong> 매일 저녁 10분 사용</li>
+                            </ul>
+                            <div class="tag-row">
+                                <span class="badge badge-mint">미세전류</span>
+                                <span class="badge badge-charcoal">이온 유도</span>
+                            </div>
+                        </div>
+                        <div class="content-visual">
+                            <div class="visual-mockup">
+                                <div class="device-glow active-ion"></div>
+                                <img src="assets/aethera_device.png" alt="Ion Lift Head" class="tab-device-img">
+                                <div class="dynamic-wave ion-wave"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel 2 -->
+                    <div class="tab-content" id="head-sonic">
+                        <div class="content-text">
+                            <h3>마이크로 소닉 클렌징 헤드</h3>
+                            <p class="content-desc">분당 12,000회의 미세 입체 진동이 피부 표면과 모공 속의 미세먼지 및 각질을 피부 자극 없이 부드럽게 세정해 줍니다.</p>
+                            <ul class="spec-list">
+                                <li><strong>주요 기술:</strong> 마이크로 고주파 초음파 진동 (Sonic Wave)</li>
+                                <li><strong>주요 효과:</strong> 모공 속 초미세먼지 99.8% 세정, 각질 정돈</li>
+                                <li><strong>권장 사용 주기:</strong> 주 2~3회 세안 단계</li>
+                            </ul>
+                            <div class="tag-row">
+                                <span class="badge badge-mint">초음파 진동</span>
+                                <span class="badge badge-charcoal">딥 클렌징</span>
+                            </div>
+                        </div>
+                        <div class="content-visual">
+                            <div class="visual-mockup">
+                                <div class="device-glow active-sonic"></div>
+                                <img src="assets/aethera_device.png" alt="Sonic Cleansing Head" class="tab-device-img">
+                                <div class="dynamic-wave sonic-wave"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Panel 3 -->
+                    <div class="tab-content" id="head-thermal">
+                        <div class="content-text">
+                            <h3>써멀 콜라겐 부스트 헤드</h3>
+                            <p class="content-desc">42°C의 미온 열감이 콜라겐 세포 활성화를 촉진하고 모공을 부드럽게 열어 유효 성분의 즉각적인 침투를 돕습니다.</p>
+                            <ul class="spec-list">
+                                <li><strong>주요 기술:</strong> 써멀 42°C 스마트 온도 제어</li>
+                                <li><strong>주요 효과:</strong> 미세 순환 촉진, 콜라겐 밀도 활성화</li>
+                                <li><strong>권장 사용 주기:</strong> 주 3회 스페셜 영양 공급 단계</li>
+                            </ul>
+                            <div class="tag-row">
+                                <span class="badge badge-mint">42°C 써멀 테라피</span>
+                                <span class="badge badge-charcoal">콜라겐 활성</span>
+                            </div>
+                        </div>
+                        <div class="content-visual">
+                            <div class="visual-mockup">
+                                <div class="device-glow active-thermal"></div>
+                                <img src="assets/aethera_device.png" alt="Thermal Boost Head" class="tab-device-img">
+                                <div class="dynamic-wave thermal-wave"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Tech Dashboard Section -->
+        <section id="tech-dashboard" class="dashboard-section">
+            <div class="dashboard-container">
+                <div class="dashboard-visual">
+                    <div class="device-screen-mockup">
+                        <div class="screen-header">
+                            <span class="brand">arlloy SMART OS</span>
+                            <div class="battery-status" id="battery-indicator">
+                                <span class="battery-level-text">85%</span>
+                                <div class="battery-icon">
+                                    <div class="battery-fill" id="battery-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="screen-body">
+                            <div class="mode-display">
+                                <span class="label">CURRENT MODE</span>
+                                <span class="mode-val" id="mode-val">ION+ EXPULSION</span>
+                            </div>
+                            
+                            <div class="intensity-display">
+                                <span class="label">INTENSITY LEVEL</span>
+                                <div class="level-bars" id="level-bars">
+                                    <span class="bar active"></span>
+                                    <span class="bar active"></span>
+                                    <span class="bar active"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                </div>
+                                <span class="level-num" id="level-num">LEVEL 3</span>
+                            </div>
+                            
+                            <div class="status-indicator">
+                                <span class="pulse-indicator"></span>
+                                <span class="status-text" id="status-text">DEVICE STABLE & OPERATIONAL</span>
+                            </div>
+                        </div>
+                        
+                        <div class="screen-footer">
+                            <div class="safety-cert">
+                                <svg class="cert-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                </svg>
+                                <span>TSA FLIGHT LEGAL CERTIFIED</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-controls">
+                    <div class="tag-badge">
+                        <span class="mint-dot"></span>
+                        INTERACTIVE SIMULATOR
+                    </div>
+                    <h2 class="controls-title">스마트 테크 디바이스 시뮬레이터</h2>
+                    <p class="controls-desc">
+                        알로이 이온코어의 핵심 스마트 인터페이스를 미리 조작해 보세요. 배터리 상태, 충전 시스템, 강도 조절 및 기내 반입 합법 설계를 확인할 수 있습니다.
+                    </p>
+                    
+                    <div class="control-groups">
+                        <!-- Control 1: Charge Battery -->
+                        <div class="control-card">
+                            <h4>스마트 충전 시뮬레이션</h4>
+                            <p>기내 반입 안전 리튬 셀의 고속 충전 방식을 체험해 보세요.</p>
+                            <button class="btn btn-primary btn-sm" id="btn-charge">배터리 급속 충전</button>
+                        </div>
+                        
+                        <!-- Control 2: Mode Toggle -->
+                        <div class="control-card">
+                            <h4>스킨케어 모드 스위치</h4>
+                            <p>이온 흡수, 이온 추출, 써멀 부스트 모드를 변경합니다.</p>
+                            <div class="btn-group">
+                                <button class="btn btn-outline btn-sm active" data-mode="ion-plus">ION+ 추출</button>
+                                <button class="btn btn-outline btn-sm" data-mode="ion-minus">ION- 흡수</button>
+                                <button class="btn btn-outline btn-sm" data-mode="thermal">써멀 모드</button>
+                            </div>
+                        </div>
+
+                        <!-- Control 3: Intensity Control -->
+                        <div class="control-card">
+                            <h4>이온 강도 제어 (1-5단계)</h4>
+                            <p>사용자 피부 상태에 따른 미세전류 강도를 안전하게 제어합니다.</p>
+                            <input type="range" min="1" max="5" value="3" class="slider" id="intensity-slider">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Advantages (Features Card Section) -->
+        <section id="features" class="features-section">
+            <div class="section-header">
+                <span class="sub-title">CORE ADVANTAGES</span>
+                <h2 class="section-title">왜 알로이 이온코어여야 할까요?</h2>
+                <p class="section-desc">완벽한 피부 케어를 위해 엄선된 핵심 혁신 기술이 하나로 집약되었습니다.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <div class="feature-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E3844" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="9" y1="3" x2="9" y2="21"></line>
+                            <line x1="15" y1="3" x2="15" y2="21"></line>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="3" y1="15" x2="21" y2="15"></line>
+                        </svg>
+                    </div>
+                    <h3>3-in-1 다목적 어태치먼트</h3>
+                    <p>별도의 기기 구매 필요 없이 마그네틱 가이드 라인을 따라 가볍게 장착하면, 클렌징부터 탄력 및 온열 스페셜 탄력 케어까지 마스터할 수 있습니다.</p>
+                </div>
+
+                <!-- Card 2 (Flight-Legal Highlighted) -->
+                <div class="feature-card highlighted">
+                    <div class="card-badge">RECOMMENDED & SAFETY</div>
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E3844" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <path d="M12 22V12"></path>
+                            <path d="M12 12l8.7-5"></path>
+                            <path d="M12 12L3.3 7"></path>
+                        </svg>
+                    </div>
+                    <h3>기내 반입 합법 인증 (TSA)</h3>
+                    <p>내장 리튬이온 배터리가 국제 항공 안전 가이드라인(100Wh 미만)을 철저히 충족합니다. 기내 소지품이나 캐리어에 안심하고 보관하고 여행지에서도 빛나는 피부를 유지하세요.</p>
+                    <div class="card-footer-mark">
+                        <span class="mint-dot"></span> 100% TSA & FAA 기준 통과
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E3844" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v20"></path>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3>정밀 이온 감지 제어</h3>
+                    <p>스킨 센서 칩이 피부의 수분 함량을 즉각 감지하여 피부 장벽 상태에 최적화된 미세 전류 전하량을 마이크로초 단위로 분배 및 안전하게 주입합니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Customizer & Order Section -->
+        <section id="customizer" class="order-section">
+            <div class="order-container">
+                <div class="order-gallery">
+                    <div class="gallery-wrapper">
+                        <img src="assets/aethera_device.png" alt="arlloy Device" class="gallery-main-img" id="customizer-img">
+                        <div class="gallery-thumbnails">
+                            <div class="thumb active" onclick="changeCustomizerImage('assets/aethera_device.png', this)">
+                                <img src="assets/aethera_device.png" alt="Device Angle 1">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-options">
+                    <div class="price-header">
+                        <span class="brand-tag">arlloy OFFICIAL STORE</span>
+                        <h2 class="product-title">알로이 이온코어 3-in-1 풀 스킨케어 패키지</h2>
+                        <div class="price-row">
+                            <span class="discount-rate">25% OFF</span>
+                            <span class="original-price">₩398,000</span>
+                            <span class="current-price" id="total-price-display">₩298,500</span>
+                        </div>
+                    </div>
+
+                    <div class="options-body">
+                        <!-- Option 1: Base Color -->
+                        <div class="option-group">
+                            <label class="option-label">바디 컬러 선택</label>
+                            <div class="color-options">
+                                <label class="color-radio">
+                                    <input type="radio" name="color-select" value="slate" checked>
+                                    <span class="color-btn slate-color"></span>
+                                    <span class="color-name">딥 슬레이트 차콜 (PANTONE 2024 C)</span>
+                                </label>
+                                <label class="color-radio">
+                                    <input type="radio" name="color-select" value="silver">
+                                    <span class="color-btn silver-color"></span>
+                                    <span class="color-name">퓨어 메탈릭 실버</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Option 2: Add Attachments -->
+                        <div class="option-group">
+                            <label class="option-label">교체 헤드 추가 구성</label>
+                            <div class="attachment-checklist">
+                                <label class="check-item">
+                                    <input type="checkbox" id="add-ion" checked disabled>
+                                    <span class="check-box"></span>
+                                    <span class="item-name">이온 리프트 페이셜 헤드 (기본 포함)</span>
+                                    <span class="item-price">기본 제공</span>
+                                </label>
+                                <label class="check-item">
+                                    <input type="checkbox" id="add-sonic" class="price-adder" data-price="35000">
+                                    <span class="check-box"></span>
+                                    <span class="item-name">마이크로 소닉 클렌징 헤드 추가</span>
+                                    <span class="item-price">+₩35,000</span>
+                                </label>
+                                <label class="check-item">
+                                    <input type="checkbox" id="add-thermal" class="price-adder" data-price="45000">
+                                    <span class="check-box"></span>
+                                    <span class="item-name">써멀 콜라겐 부스트 헤드 추가</span>
+                                    <span class="item-price">+₩45,000</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Option 3: Quantity -->
+                        <div class="option-group qty-group">
+                            <label class="option-label">구매 수량</label>
+                            <div class="qty-selector">
+                                <button class="qty-btn" id="qty-minus">-</button>
+                                <input type="number" id="qty-input" value="1" min="1" max="10" readonly>
+                                <button class="qty-btn" id="qty-plus">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Summary & CTA -->
+                    <div class="order-summary">
+                        <div class="summary-row">
+                            <span>선택 품목 합계</span>
+                            <span class="summary-val" id="summary-price">₩298,500</span>
+                        </div>
+                        <div class="summary-row delivery-row">
+                            <span>배송비</span>
+                            <span class="summary-val">무료 배송 (해외 배송 가능 / TSA 안심 마크 포함)</span>
+                        </div>
+                    </div>
+
+                    <div class="order-cta-row">
+                        <button class="btn btn-primary btn-lg" id="btn-buy">지금 구매하기</button>
+                        <button class="btn btn-secondary btn-lg" id="btn-cart">장바구니 담기</button>
+                    </div>
+                    
+                    <div class="shipping-info-badge">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="3" width="15" height="13"></rect>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                        <span>오후 2시 이전 주문 시 당일 발송 (공휴일 제외)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Support FAQ Section -->
+        <section class="faq-section">
+            <div class="section-header">
+                <span class="sub-title">FAQ</span>
+                <h2 class="section-title">자주 묻는 질문</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Q1. 기내 반입이 정말로 가능한가요? 수하물 규정에 걸리지 않나요?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>네, 안심하고 반입하실 수 있습니다. 알로이 이온코어의 리튬 배터리 셀 용량은 3.7V / 2,200mAh로 총 8.14Wh입니다. 국제 항공운송협회(IATA) 및 TSA 규정에 따르면 100Wh 이하의 리튬 이온 배터리가 내장된 기기는 휴대 수하물(기내 휴대)로 100% 반입이 허용됩니다. 단, 위탁 수하물(부치는 짐)은 항공사별로 금지될 수 있으니 꼭 기내로 직접 소지해 주시길 권장합니다.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Q2. 갈바닉 이온 도입의 원리는 무엇이며 매일 써도 되나요?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>갈바닉 이온 기능은 같은 극성의 전하끼리 밀어내는 성질을 이용합니다. 음이온(-) 모드는 고농도 비타민C나 에센스를 깊숙이 침투시키고, 양이온(+) 모드는 모공 속의 양이온성 노폐물을 흡착하여 밖으로 끌어내는 역할을 합니다. 이온 도입 강도를 조절하여 민감한 피부 상태에 맞게 커스텀할 수 있어 매일 순하게 사용하실 수 있습니다.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Q3. 충전이 제대로 진행되지 않는 경우 조치 방법은 어떻게 되나요?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>기기가 방전 상태에 도달한 경우, 충전기를 연결해도 LED 화면이 켜지기까지 약 1~2분의 미세 전류 로딩 시간이 필요할 수 있습니다. 기본 제공되는 전용 마그네틱 포트에 밀착시켜 고정해 주시고, 5V/2A 사양의 안전 어댑터를 사용해 충전해 주시기 바랍니다. 충전 중에는 스마트 디바이스 시뮬레이터와 동일하게 배터리 잔량 막대가 차례대로 점등됩니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo">arlloy</span>
+                <p class="brand-desc">arlloy는 혁신적인 스마트 테크놀로지와 타협하지 않는 최고급 에스테틱 미학을 융합한 프리미엄 테크-뷰티 디바이스 리딩 브랜드입니다.</p>
+                <div class="certifications">
+                    <span class="cert-badge">TSA COMPLIANT</span>
+                    <span class="cert-badge">KC SAFETY CERTIFIED</span>
+                    <span class="cert-badge">CE CERTIFIED</span>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>NAVIGATION</h4>
+                <a href="#hero">Home</a>
+                <a href="#head-change">3-in-1 System</a>
+                <a href="#tech-dashboard">Tech Simulator</a>
+                <a href="#features">Features</a>
+                <a href="#customizer">Order Now</a>
+            </div>
+
+            <div class="footer-contact">
+                <h4>CONTACT & LEGAL</h4>
+                <p>주식회사 알로이 랩스 | 대표자: 홍길동</p>
+                <p>서울특별시 강남구 테헤란로 123 알로이 빌딩 5층</p>
+                <p>고객센터: 1544-0000 | support@arlloy.beauty</p>
+                <p class="copyright">&copy; 2026 arlloy Labs Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
